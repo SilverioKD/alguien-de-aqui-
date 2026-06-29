@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">alguien de aquí</string>
+    <string name="anon_label">alguien · %s</string>
+    <string name="poll_prefix">Encuesta · %s</string>
+    <string name="vote_v">V · Me consta %d</string>
+    <string name="vote_f">F · Puro humo %d</string>
+    <string name="expires_in_days">Desaparece en %1$dd %2$dh</string>
+    <string name="expires_in_hours">Desaparece en %1$dh %2$dm</string>
+    <string name="expires_in_minutes">Desaparece en %1$dm %2$ds</string>
+    <string name="expires_in_seconds">Desaparece en %1$ds</string>
+    <string name="empty_state_default">Hoy nadie quiso quemar a nadie... todavía.</string>
 </resources>
