@@ -8,6 +8,7 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import com.alguiendeaqui.app.databinding.ActivityMainBinding
 import java.util.concurrent.TimeUnit
+import androidx.core.content.edit
 
 class MainActivity : AppCompatActivity() {
 
@@ -79,10 +80,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun clearNotificationBadge() {
-        getSharedPreferences("notifications", MODE_PRIVATE)
-            .edit()
-            .putBoolean("has_new_notifications", false)
-            .apply()
+        getSharedPreferences("notifications", MODE_PRIVATE).edit {
+            putBoolean("has_new_notifications", false)
+        }
         binding.bottomNav.removeBadge(R.id.nav_notifications)
     }
+
 }
